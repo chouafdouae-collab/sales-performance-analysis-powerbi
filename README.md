@@ -41,7 +41,15 @@ This project focuses on analyzing sales performance using SQL Server and Power B
 
 ## 📊 Dashboard Preview
 
-Dashboard screenshots will be added here.
+### Dashboard Overview
+<img width="512" height="512" alt="sales" src="https://github.com/user-attachments/assets/870436e8-7fa0-4b11-a33c-4306aeacf903" />
+
+
+### Sales Analysis
+![Sales Analysis](Images/sales_analysis.png)
+
+### Discount Analysis
+![Discount Analysis](Images/discount_analysis.png)
 
 ## 📁 Project Structure
 
