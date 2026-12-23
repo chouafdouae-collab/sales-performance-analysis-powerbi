@@ -45,6 +45,27 @@ discount_analysis.png
 - SQL: Data cleaning and analysis queries.
 - PowerBI: Interactive Power BI dashboard.
 - Images: Dashboard screenshots.
+
+  ---
+
+## 📸 Dashboard Screenshots
+
+### 1. Dashboard Overview
+![Dashboard Overview](Images/dashboard_overview.png)
+
+### 2. Sales Analysis
+![Sales Analysis](Images/sales_analysis.png)
+
+### 3. Discount Analysis
+![Discount Analysis](Images/discount_analysis.png)
+
+---
+
+## 📬 Contact
+
+Interested in data analytics and business intelligence opportunities.
+
+**GitHub:** [My GitHub Profile](https://github.com/chouafdouae-collab)
 - Dataset: Cleaned dataset.
 
 ## 👩‍💻 Author
