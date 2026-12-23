@@ -39,18 +39,7 @@ This project focuses on analyzing sales performance using SQL Server and Power B
 - High discounts negatively affected profitability.
 - Sales increased from 2014 to 2017.
 
-## 📊 Dashboard Preview
-
-### Dashboard Overview
-<img width="512" height="512" alt="sales" src="https://github.com/user-attachments/assets/870436e8-7fa0-4b11-a33c-4306aeacf903" />
-
-
-### Sales Analysis
-![Sales Analysis](Images/sales_analysis.png)
-
-### Discount Analysis
-![Discount Analysis](Images/discount_analysis.png)
-
+discount_analysis.png
 ## 📁 Project Structure
 
 - SQL: Data cleaning and analysis queries.
